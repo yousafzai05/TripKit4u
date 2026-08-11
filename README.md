@@ -236,6 +236,8 @@ Developed for **SoftTech**
 
 * **GitHub:** [github.com/yousafzai05](https://github.com/yousafzai05)
 * **LinkedIn:** [linkedin.com/in/marjan-yousafzai](https://www.linkedin.com/in/marjan-yousafzai/)
+* **LinkedIn Post:** [linkedin.com/in/TripKit-Post](https://www.linkedin.com/posts/marjan-yousafzai_tripkit-reactnative-expo-activity-7492906655769051136-hutO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFvxKS8BSce2Mt9biloI89jiGK4qydxrvrA)
+
 * **Email:** [yousafzaimarjan05@gmail.com](mailto:yousafzaimarjan05@gmail.com)
 
 ---
