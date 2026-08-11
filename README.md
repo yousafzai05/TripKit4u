@@ -1,50 +1,263 @@
-# Welcome to your Expo app 👋
+# TripKit
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+### Smart Travel Assistant
 
-## Get started
+**TripKit** is a smart travel planning application developed by **SoftTech** to help travelers plan trips and pack efficiently. The app creates personalized packing plans based on trip details such as destination, travel dates, trip type, travel style, luggage type, and weather conditions.
 
-1. Install dependencies
+> **Pack smarter. Travel easier.**
 
-   ```bash
-   npm install
-   ```
+---
 
-2. Start the app
+## About TripKit
 
-   ```bash
-   npx expo start
-   ```
+TripKit is designed to make travel preparation simpler and more organized. Users can create and manage trips, receive personalized packing recommendations, track packing progress, and review travel insights.
 
-In the output, you'll find options to open the app in a
+The application provides a clean and modern interface with support for light, dark, and system-default themes.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Features
 
-## Get a fresh project
+* **Trip Planning**
 
-When you're ready, run:
+  * Create and manage travel plans
+  * Add destination and travel dates
+  * Select trip type and travel style
+  * Choose luggage preferences
+  * Add optional trip notes
 
-```bash
-npm run reset-project
+* **Smart Packing Plans**
+
+  * Personalized packing recommendations
+  * Categorized packing items
+  * Custom packing items
+  * Quantity tracking
+  * Optional notes for individual items
+  * Mark items as packed
+  * Delete unwanted items
+  * Edit existing packing items
+
+* **Packing Progress**
+
+  * Real-time packing completion percentage
+  * Animated progress indicator
+  * Packed and remaining item counts
+  * Completion celebration when everything is packed
+
+* **Trip Management**
+
+  * View trip details
+  * Edit existing trips
+  * Delete trips with confirmation
+  * Track trip duration and preferences
+
+* **Travel Insights**
+
+  * Average packing completion
+  * Total trips planned
+  * Top packing categories
+  * Frequently used items
+  * Completed trip statistics
+  * Travel summary and smart tips
+
+* **Appearance**
+
+  * Light theme
+  * Dark theme
+  * System Default theme
+
+* **User-Friendly Interface**
+
+  * Clean and responsive design
+  * Smooth animations
+  * Interactive buttons and cards
+  * Organized navigation
+  * Mobile-friendly experience
+
+---
+
+## Tech Stack
+
+| Technology                | Purpose                             |
+| ------------------------- | ----------------------------------- |
+| React Native              | Mobile application development      |
+| Expo                      | Development and application tooling |
+| JavaScript / TypeScript   | Application development             |
+| React Hooks               | State and lifecycle management      |
+| AsyncStorage              | Local data persistence              |
+| Expo Haptics              | Haptic feedback                     |
+| React Native Animated     | UI animations                       |
+| React Native Vector Icons | Icons and interface elements        |
+
+---
+
+## Application Structure
+
+```text
+TripKit/
+├── app/
+├── assets/
+│   └── images/
+├── constants/
+├── scripts/
+├── .expo/
+├── .vscode/
+├── app.json
+├── package.json
+├── package-lock.json
+├── eslint.config.js
+├── tsconfig.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## Core Functionality
 
-To learn more about developing your project with Expo, look at the following resources:
+### Create a Trip
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Users can create a trip by providing:
 
-## Join the community
+* Trip name
+* Destination
+* Start date
+* End date
+* Trip type
+* Travel style
+* Luggage type
+* Additional notes
 
-Join our community of developers creating universal apps.
+TripKit then uses the trip information to organize the user's travel preparation.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Manage Packing List
+
+Users can:
+
+1. View recommended packing items.
+2. Add custom items.
+3. Edit packing items.
+4. Set item quantities.
+5. Add item-specific notes.
+6. Mark items as packed.
+7. Delete items when they are no longer required.
+
+### Track Progress
+
+The Packing Plan screen provides a visual progress indicator showing how much of the packing list has been completed.
+
+When all items are packed, TripKit displays a completion message:
+
+> **You're all packed! Have a great trip.**
+
+---
+
+## Insights
+
+TripKit includes an **Insights** section that helps users understand their travel and packing patterns.
+
+It can display:
+
+* Average packing completion
+* Number of trips planned
+* Most-used packing categories
+* Frequently packed items
+* Completed trips
+* Total packed items
+* Smart travel tips
+
+---
+
+## Theme Support
+
+TripKit supports three appearance modes:
+
+* **Light**
+* **Dark**
+* **System Default**
+
+The System Default option automatically follows the device's current appearance preference.
+
+---
+
+## Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/yousafzai05/TripKit4u.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd TripKit4u
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the Expo Development Server
+
+```bash
+npx expo start
+```
+
+You can then open the application using **Expo Go** on a mobile device or an available emulator.
+
+---
+
+## Development
+
+This project was developed using the **Expo and React Native** ecosystem.
+
+During development, the application focused on:
+
+* Component-based UI development
+* State management with React Hooks
+* Local data handling
+* Responsive mobile layouts
+* Interactive user interfaces
+* Animated UI elements
+* Theme management
+* Travel and packing data organization
+
+---
+
+## Developer
+
+### Marjan Yousafzai
+
+**Full Stack Developer**
+
+Developed for **SoftTech**
+
+* **GitHub:** [github.com/yousafzai05](https://github.com/yousafzai05)
+* **LinkedIn:** [linkedin.com/in/marjan-yousafzai](https://www.linkedin.com/in/marjan-yousafzai/)
+* **Email:** [yousafzaimarjan05@gmail.com](mailto:yousafzaimarjan05@gmail.com)
+
+---
+
+## Company
+
+### SoftTech
+
+**TripKit** is developed by **SoftTech**, with the goal of creating practical and user-friendly technology solutions.
+
+---
+
+## Project Status
+
+**Version:** 1.0.0
+
+**Status:** Completed
+
+---
+
+## License
+
+This project is developed by **SoftTech** and **Marjan Yousafzai**.
+
+© 2026 SoftTech. All rights reserved.
